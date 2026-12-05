@@ -1,0 +1,109 @@
+{
+  "version": 1,
+  "generado": "2026-12-05T14:14:59-05:00",
+  "fuentes": {
+    "firms-fuegos": {
+      "id": "firms-fuegos",
+      "nombre": "Fuegos activos (VIIRS)",
+      "entidad": "NASA FIRMS",
+      "url": "https://firms.modaps.eosdis.nasa.gov/",
+      "licencia": "Datos abiertos de la NASA; citar a NASA FIRMS",
+      "cadencia": "tiempo casi real",
+      "estado": "ok",
+      "mensaje": "1668 detecciones en Colombia en los últimos 7 días.",
+      "ultima_revision": "2026-12-05T14:14:59-05:00",
+      "ultimo_cambio": "2026-12-05T14:14:59-05:00",
+      "filas": 12643,
+      "filas_nuevas": 478,
+      "cobertura": {
+        "desde": "2026-10-27",
+        "hasta": "2026-12-05"
+      },
+      "archivos": [
+        "incendios/firms/2026-12.parquet"
+      ]
+    },
+    "ideam-precipitacion": {
+      "id": "ideam-precipitacion",
+      "nombre": "Precipitación, total diario por estación",
+      "entidad": "IDEAM",
+      "url": "https://www.datos.gov.co/d/s54a-sgyg",
+      "licencia": "CC BY-SA 4.0 (datos.gov.co)",
+      "cadencia": "diaria (lecturas cada 1 a 60 minutos)",
+      "estado": "ok",
+      "mensaje": "530 estaciones entre 2026-11-30 y 2026-12-04; 10 de 2616 días marcados como sospechosos.",
+      "ultima_revision": "2026-12-05T14:14:59-05:00",
+      "ultimo_cambio": "2026-12-05T14:14:59-05:00",
+      "filas": 41806,
+      "filas_nuevas": 524,
+      "cobertura": {
+        "desde": "2026-09-04",
+        "hasta": "2026-12-04"
+      },
+      "archivos": [
+        "clima/ideam_precipitacion/2026-12.parquet"
+      ]
+    },
+    "ideam-temperatura": {
+      "id": "ideam-temperatura",
+      "nombre": "Temperatura del aire, resumen diario por estación",
+      "entidad": "IDEAM",
+      "url": "https://www.datos.gov.co/d/sbwg-7ju4",
+      "licencia": "CC BY-SA 4.0 (datos.gov.co)",
+      "cadencia": "diaria (lecturas cada 1 a 60 minutos)",
+      "estado": "ok",
+      "mensaje": "344 estaciones entre 2026-11-30 y 2026-12-04; 39 de 1700 días marcados como sospechosos.",
+      "ultima_revision": "2026-12-05T14:14:59-05:00",
+      "ultimo_cambio": "2026-12-05T14:14:59-05:00",
+      "filas": 27321,
+      "filas_nuevas": 339,
+      "cobertura": {
+        "desde": "2026-09-04",
+        "hasta": "2026-12-04"
+      },
+      "archivos": [
+        "clima/ideam_temperatura/2026-12.parquet"
+      ]
+    },
+    "mgn-municipios": {
+      "id": "mgn-municipios",
+      "nombre": "Límites municipales (Marco Geoestadístico Nacional)",
+      "entidad": "DANE",
+      "url": "https://geoportal.dane.gov.co/servicios/descarga-y-metadatos/datos-geoestadisticos/",
+      "licencia": "Uso libre con atribución al DANE",
+      "cadencia": "anual",
+      "estado": "sin_cambios",
+      "mensaje": "Capa vigente (IGAC, copia del MGN (vigencia 2021)).",
+      "ultima_revision": "2026-12-05T14:14:59-05:00",
+      "ultimo_cambio": "2026-11-21T12:57:51-05:00",
+      "filas": 1121,
+      "filas_nuevas": 0,
+      "cobertura": {
+        "desde": null,
+        "hasta": null
+      },
+      "archivos": []
+    },
+    "usgs-sismos": {
+      "id": "usgs-sismos",
+      "nombre": "Sismos de magnitud 4 o más",
+      "entidad": "Servicio Geológico de Estados Unidos (USGS)",
+      "url": "https://earthquake.usgs.gov/earthquakes/search/",
+      "licencia": "Dominio público (USGS)",
+      "cadencia": "tiempo real",
+      "estado": "ok",
+      "mensaje": "17 eventos consultados desde 2026-11-03; 13 revisados por el USGS.",
+      "ultima_revision": "2026-12-05T14:14:59-05:00",
+      "ultimo_cambio": "2026-12-05T14:14:59-05:00",
+      "filas": 7258,
+      "filas_nuevas": 1,
+      "cobertura": {
+        "desde": "1973-01-05",
+        "hasta": "2026-12-05"
+      },
+      "archivos": [
+        "sismos/usgs/2026.parquet"
+      ]
+    }
+  }
+}
